@@ -243,3 +243,6 @@ def fee():
     db = get_db()
     name = db.execute("SELECT username FROM fees_paid").fetchall()
     return render_template("Feestatus.html", name=name)
+
+if __name__ == "__main__":
+    app.run(debug=True)

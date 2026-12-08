@@ -1,6 +1,5 @@
 # 🏋️ BulkUp: GymReaper
 
-#### 📽️ Video Demo: [Watch on YouTube](https://youtu.be/4T4zizVljX8)
 
 ---
 
@@ -98,6 +97,8 @@ View a list of all users who have paid their fees — no manual registers requir
 
 3. **Install dependencies**
    ```bash
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
    pip install -r requirements.txt
 
 4. **Run the App**
